@@ -1,0 +1,92 @@
+export const certificates = [
+  {
+    title: 'Physics-Informed Neural Networks (PINNs) Expert Talk',
+    category: 'AI & Research',
+    issuer: 'Dayananda Sagar University',
+    file: '01-physics-informed-neural-networks-pinns-expert-talk.pdf',
+  },
+  {
+    title: 'Curve Fitting Onramp',
+    category: 'Mathematics',
+    issuer: 'MathWorks',
+    file: '02-curve-fitting-onramp.pdf',
+  },
+  {
+    title: 'Statistics Onramp',
+    category: 'Mathematics',
+    issuer: 'MathWorks',
+    file: '03-statistics-onramp.pdf',
+  },
+  {
+    title: 'AI in Data Engineering Workshop',
+    category: 'AI & Research',
+    issuer: 'Tech Vedas',
+    file: '04-ai-in-data-engineering-workshop.pdf',
+  },
+  {
+    title: 'Complete Data Science, ML, DL & NLP Bootcamp',
+    category: 'AI & Research',
+    issuer: 'Udemy',
+    file: '05-complete-data-science-ml-dl-nlp-bootcamp.pdf',
+  },
+  {
+    title: 'Quantum Fundamentals',
+    category: 'Foundations',
+    issuer: 'WISER / Qubitech',
+    file: '06-quantum-fundamentals.pdf',
+  },
+  {
+    title: 'Python for Data Structures, Algorithms & Interviews',
+    category: 'Programming',
+    issuer: 'Udemy',
+    file: '07-python-for-data-structures-algorithms-interviews.pdf',
+  },
+  {
+    title: 'Data Analysis with Python',
+    category: 'Data Analytics',
+    issuer: 'IBM · Cognitive Class',
+    file: '08-data-analysis-with-python-ibm.pdf',
+  },
+  {
+    title: 'Data Analytics Internship',
+    category: 'Data Analytics',
+    issuer: 'Infotact Solutions',
+    file: '09-data-analytics-internship.pdf',
+  },
+  {
+    title: 'Data Analytics Training',
+    category: 'Data Analytics',
+    issuer: 'Infotact Solutions',
+    file: '10-data-analytics-training.pdf',
+  },
+  {
+    title: 'Nestlé E-learning 2025: Resilience',
+    category: 'Foundations',
+    issuer: 'Nestlé',
+    file: '11-nestle-e-learning-2025-resilience.pdf',
+  },
+  {
+    title: 'Pep Supply Chain Stars Awareness Workshop',
+    category: 'Business',
+    issuer: 'PepsiCo / Internshala',
+    file: '12-pep-supply-chain-stars-awareness-workshop.jpeg',
+  },
+  {
+    title: 'Roadmap to Become a Machine Learning Engineer',
+    category: 'AI & Research',
+    issuer: 'Scaler',
+    file: '13-roadmap-to-become-a-machine-learning-engineer.png',
+  },
+  {
+    title: 'Data Visualisation: Empowering Business with Effective Insights',
+    category: 'Data Analytics',
+    issuer: 'Tata · Forage',
+    file: '14-data-visualisation-empowering-business-with-effective-insights.pdf',
+  },
+  {
+    title: 'Complete Data Analyst Bootcamp',
+    category: 'Data Analytics',
+    issuer: 'Udemy',
+    file: '15-complete-data-analyst-bootcamp.pdf',
+  },
+];
